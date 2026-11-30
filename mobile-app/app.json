@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "SUDU FARMS",
+    "slug": "sudu-farms",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "sudufarms",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.sudufarms.app"
+    },
+    "android": {
+      "package": "in.sudufarms.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#6A202C"
+      },
+      "permissions": []
+    },
+    "splash": {
+      "backgroundColor": "#F7F1E7"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
