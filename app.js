@@ -1,6 +1,7 @@
 const menu=document.querySelector('.menu-toggle');const nav=document.querySelector('.nav');menu?.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});nav?.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menu?.setAttribute('aria-expanded','false');if(menu)menu.textContent='☰'}));document.getElementById('year').textContent=new Date().getFullYear();
 
 let language='en';
+const basketField=document.getElementById('basketField');
 let chosenPlan='home',cadence='weekly';
 const prices={mini:{weekly:149,ten:169,daily:79},home:{weekly:269,ten:299,daily:139},family:{weekly:389,ten:429,daily:199}};
 const quantities={mini:{weekly:['500 g','500 g','1 bunch','250 g','250 g'],ten:['750 g','750 g','1 bunch','350 g','350 g'],daily:['200 g','200 g','½ bunch','150 g','150 g']},home:{weekly:['1 kg','1 kg','2 bunches','500 g','500 g'],ten:['1.25 kg','1.25 kg','2 bunches','650 g','650 g'],daily:['350 g','350 g','1 bunch','250 g','250 g']},family:{weekly:['1.5 kg','1.5 kg','3 bunches','1 kg','1 kg'],ten:['2 kg','2 kg','3 bunches','1.25 kg','1.25 kg'],daily:['500 g','500 g','1½ bunches','350 g','350 g']}};
